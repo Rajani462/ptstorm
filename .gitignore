@@ -1,7 +1,63 @@
-.Rproj.user
+# -------------------------------
+# R / RStudio
+# -------------------------------
+.Rproj.user/
 .Rhistory
 .RData
 .Ruserdata
-~/R_projects/ptstorm/projects/examples/data
-~/R_projects/ptstorm/projects/examples/fig
-~/R_projects/ptstorm/projects/examples/results
+
+# -------------------------------
+# Project-level data (raw + processed)
+# -------------------------------
+projects/**/data/raw/
+projects/**/data/pre_processed/
+
+# -------------------------------
+# Project-level outputs (results + figures)
+# -------------------------------
+projects/**/results/
+projects/**/fig/
+
+# -------------------------------
+# Example project (if any)
+# -------------------------------
+projects/examples/data/
+projects/examples/fig/
+projects/examples/results/
+
+# -------------------------------
+# Shared data (large/shared files)
+# -------------------------------
+data_shared/
+
+# -------------------------------
+# Databases (local, not tracked)
+# -------------------------------
+database/
+
+# -------------------------------
+# Notebook artifacts
+# -------------------------------
+*.ipynb_checkpoints/
+*.Rmd~
+*.qmd~
+*.html
+
+# -------------------------------
+# Julia
+# -------------------------------
+.julia/
+
+# -------------------------------
+# OS / temporary files
+# -------------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------------
+# Logs / temp files
+# -------------------------------
+*.log
+*.tmp
+*.bak
+*.swp
