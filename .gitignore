@@ -11,6 +11,10 @@
 !/scripts/
 !/source/
 
+!/pilot_regions/
+/pilot_regions/*
+!/pilot_regions/scripts/
+
 # 3. Re-ignore specific subfolders inside 'main' that contain data/logs
 /main/results/
 /main/logs/
