@@ -1,0 +1,26 @@
+# 1. Ignore EVERYTHING by default
+/*
+
+# 2. Whitelist (Allow) these specific files and folders
+!/.gitignore
+!/README.md
+!/Project.toml
+!/julia_wrapper.sh
+!/*.R
+!/main/
+!/scripts/
+!/source/
+
+# 3. Re-ignore specific subfolders inside 'main' that contain data/logs
+/main/results/
+/main/logs/
+/main/fig/
+
+# 4. Explicitly block the big files just in case
+*.sif
+*.tar
+*.parquet
+data/
+results/
+logs/
+Manifest.toml
