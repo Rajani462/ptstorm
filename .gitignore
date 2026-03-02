@@ -5,6 +5,7 @@
 !/.gitignore
 !/README.md
 !/Project.toml
+!/Manifest.toml
 !/julia_wrapper.sh
 !/source/
 
@@ -29,5 +30,5 @@
 *.tar
 *.parquet
 *.nc
-Manifest.toml
+#Manifest.toml
 .Rproj.user/
